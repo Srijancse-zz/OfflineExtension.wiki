@@ -86,12 +86,106 @@ slashes followed by a space or newline
 
 |
 
-[%code block%]
+?ABBR(abbreviation)?
+|
+
+
+<abbr title="abbreviation">ABBR</abbr>
+|
+
+http://u.ri
+|
+
+
+
+<a href="http://u.ri"> http://u.ri </a>
+|
+
+
+[http://u.ri, title]
 
 |
 
 
-<pre>code block</pre>
+<a href="http://u.ri">title</a>
+|
+
+
+uri/image.png
+
+|
+
+
+<img src="uri/image.png" alt="uri/image.png"/>
+|
+
+
+[img:uri/image.png,title]
+
+|
+
+
+
+<a href="http://u.ri">title</a>
+|
+
+
+[http://u.ri, title]
+
+|
+
+
+
+<img src="uri/image.png" alt="title" title="title"/>
+|
+
+
+; term: definition
+
+|
+
+
+
+<dl><dt>term</dt><dd>definition</dd></dl>
+|
+
+* unordered
+
+* list
+|
+
+
+<ul>
+<li class="u">unordered</li>
+<li class="u">list</li>
+</ul>
+|
+
+# Item1
+
+# Item2
+
+# Item3
+|
+
+<ol>
+  <li>Item1</li>
+  <li>Item2</li>
+  <li>Item3</li>
+</ol>
+
+|
+
+<math> Some Expression </math>
+
+<math display="block"> Some Expression </math>
+|
+
+
+
+$ Some Expression $ 
+
+$ $ Some Expression $ $
 
 
 |===
