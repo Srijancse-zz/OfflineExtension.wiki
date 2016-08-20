@@ -1,0 +1,97 @@
+WikiText Supported by OfflineExtension:
+|===
+|Wiki Markup|HTML 
+
+|==h1==
+
+ …
+
+ =======h6=======
+|<h1> H1 </h1>
+
+...
+
+<h6> H6 </h6>
+
+
+|paragraphs separated
+
+
+
+by an empty line
+|
+<p>paragraphs separated</p>
+
+<p>by an empty line</p>
+
+|
+line break by two \\
+slashes followed by a space or newline
+
+|line break by two <br/>
+slashes followed by a space or newline
+
+|
+
+["quotation"]
+
+|
+
+<blockquote><p>quote</p></blockquote>
+|
+
+[%code block%]
+
+|
+
+
+<pre>code block</pre>
+
+|
+
+'''Bold'''
+|
+
+
+
+<b>Bold</b>
+|
+
+''Italics''
+|
+
+
+
+<i>Italics</i>
+|
+
+
+<sup>superscript</sup>
+
+|
+
+
+
+<sup>superscript</sup>
+|
+
+
+<sub>subscript</sub>
+
+|
+
+
+
+<sub>subscript</sub>
+
+|
+
+[%code block%]
+
+|
+
+
+<pre>code block</pre>
+
+
+|===
