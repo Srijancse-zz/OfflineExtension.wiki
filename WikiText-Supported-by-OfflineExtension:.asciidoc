@@ -1,4 +1,4 @@
-WikiText Supported by OfflineExtension:
+
 |===
 |Wiki Markup|HTML 
 
